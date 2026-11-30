@@ -1,0 +1,6 @@
+{
+  "slicer": "Fruity Slicer 2",
+  "master_limiter": "Emphasizer",
+  "trim_unused_tracks": true,
+  "sidechain_compressor": true
+}
